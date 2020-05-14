@@ -1,7 +1,7 @@
 ## AMC Enterprise Edition
 The Aerospike Management Console (AMC) is a web-based tool to monitor/manage an Aerospike cluster. It provides live updates to the current status of a cluster. 
 
-With the release of the Aerospike Monitoring Stack, Aerospike has open sourced AMC Enterprise Edition.
+With the release of the [Aerospike Monitoring Stack](https://github.com/aerospike/aerospike-monitoring), Aerospike has open sourced AMC Enterprise Edition.
 
 
 ## Community
