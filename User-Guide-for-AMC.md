@@ -1,7 +1,7 @@
 
 Here is a video on how to use the AMC Enterprise Edition:
 
-<iframe width="560" height="315" src="//www.youtube.com/embed/7HiVGPnjLLI?list=PLGo1-Ya-AEQDifS8iRv7_vR6EwcfOt7fa" frameborder="0" allowfullscreen></iframe>
+[![AMC Enterprise Edition Video UserGuide](https://img.youtube.com/vi/7HiVGPnjLLI/0.jpg)](https://youtu.be/7HiVGPnjLLI "AMC Enterprise Edition")
 
 
 Please see the [main AMC User Guide page](AMC-User-Guide) for common tasks such as starting and stopping the server.
