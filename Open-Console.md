@@ -29,7 +29,7 @@ Optionally, you can name a cluster to reconnect to it again later. In case secur
    <table border="0">
 	<tr>
 		<td>
-			<img src="/docs/amc/assets/images/1.png" alt="1" width="24" style="max-width: none">
+			<img src="https://user-images.githubusercontent.com/133497/82130125-40ace400-977d-11ea-956c-b36141053d9f.png" alt="1" width="24" style="max-width: none">
 		</td>
 		<td>
 			The Cluster Seed Node popup will display fields to enter host IP and port. Give the cluster a name which you find suitable for the cluster. The IP address text box can take an IP address, a fully qualified domain name, or even just "localhost".
@@ -37,7 +37,7 @@ Optionally, you can name a cluster to reconnect to it again later. In case secur
 	</tr>
     <tr>
 		<td>
-			<img src="/docs/amc/assets/images/2.png" alt="2" width="24" style="max-width: none">
+			<img src="https://user-images.githubusercontent.com/133497/82130127-41457a80-977d-11ea-8dbb-36065df0e4a2.png" alt="2" width="24" style="max-width: none">
 		</td>
 		<td>
 			If the Aerospike cluster has security enabled, a Log In popup will be displayed. Provide valid Username and password and click on submit.
@@ -46,7 +46,7 @@ Optionally, you can name a cluster to reconnect to it again later. In case secur
 	</table>
 
 
-<img src="/docs/amc/assets/images/open_connect.png" alt="seed node" width="500">
+<img src="https://user-images.githubusercontent.com/133497/82130102-10fddc00-977d-11ea-9d32-31399a27b133.png" alt="seed node" width="500">
  
-<img src="/docs/amc/assets/images/open_login.png" alt="Login" width="500">
+<img src="https://user-images.githubusercontent.com/133497/82130117-2d017d80-977d-11ea-9155-3678b574d4ae.png" alt="Login" width="500">
 
