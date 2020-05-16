@@ -28,16 +28,16 @@ Optionally, you can name a cluster to reconnect to it again later. In case secur
    
    <table border="0">
 	<tr>
-		<td>
-			<img src="https://user-images.githubusercontent.com/133497/82130125-40ace400-977d-11ea-956c-b36141053d9f.png" alt="1">
+		<td width="40">
+			<img src="https://user-images.githubusercontent.com/133497/82130125-40ace400-977d-11ea-956c-b36141053d9f.png" alt="1" width="40" style="max-width: none">
 		</td>
 		<td>
 			The Cluster Seed Node popup will display fields to enter host IP and port. Give the cluster a name which you find suitable for the cluster. The IP address text box can take an IP address, a fully qualified domain name, or even just "localhost".
 		</td>
 	</tr>
     <tr>
-		<td>
-			<img src="https://user-images.githubusercontent.com/133497/82130127-41457a80-977d-11ea-8dbb-36065df0e4a2.png" alt="2">
+		<td width="40">
+			<img src="https://user-images.githubusercontent.com/133497/82130127-41457a80-977d-11ea-8dbb-36065df0e4a2.png" alt="2" width="40" style="max-width: none">
 		</td>
 		<td>
 			If the Aerospike cluster has security enabled, a Log In popup will be displayed. Provide valid Username and password and click on submit.
