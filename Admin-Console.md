@@ -2,16 +2,16 @@
 
 <table border="0">
 	<tr>
-		<td>
-			<img src="https://user-images.githubusercontent.com/133497/82130125-40ace400-977d-11ea-956c-b36141053d9f.png" alt="1" style="max-width: none">
+		<td width="40">
+			<img src="https://user-images.githubusercontent.com/133497/82130125-40ace400-977d-11ea-956c-b36141053d9f.png" alt="1"  width="40" style="max-width: none">
 		</td>
 		<td>
 			Click on "Manage" from the top menu bar.
 		</td>
 	</tr>
 	<tr>
-		<td>
-			<img src="https://user-images.githubusercontent.com/133497/82130127-41457a80-977d-11ea-8dbb-36065df0e4a2.png" alt="2" style="max-width: none"> 
+		<td width="40">
+			<img src="https://user-images.githubusercontent.com/133497/82130127-41457a80-977d-11ea-8dbb-36065df0e4a2.png" alt="2"   width="40" style="max-width: none"> 
 		</td>
 		<td>
 			You can access the cluster backup, cluster restore and edit config features from this page. For Aerospike clusters with security enabled you can also access additional features like change password and user/role management.
