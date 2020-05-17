@@ -1,6 +1,6 @@
 One important function for any database is backing it up. Aerospike allows you to do backups while the cluster is still operating. This is done one namespace at a time. The output will be spread throughout a set of text files in a directory of the admin's choosing.
 
-You can also use the [command line version of the backup program](/docs/tools/backup/asbackup.html).
+You can also use the [command line version of the backup program](https://www.aerospike.com/docs/tools/backup/asbackup.html).
 
 **For Aerospike with security enabled the user needs to have sys-admin and read roles in order to access this functionality.**
 
