@@ -56,6 +56,6 @@ You can also use the [command line version of the restore program](/docs/tools/b
 	</tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/133497/82132873-75c72f80-9799-11ea-87fc-ffaa5c57ad66.png alt="cluster restore" width="800">
+<img src="https://user-images.githubusercontent.com/133497/82132873-75c72f80-9799-11ea-87fc-ffaa5c57ad66.png" alt="cluster restore" width="800">
 
 
