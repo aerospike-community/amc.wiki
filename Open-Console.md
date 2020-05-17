@@ -20,7 +20,7 @@ http://<AMC Server IP>:8081/
 
 You will be prompted for the "Host Name or IP". Simply provide the seed node so that AMC can find your Aerospike cluster. Note that you can specify any node in the cluster. The IP address text box can take an IP address, a fully qualified domain name, or even just "localhost".  If you have changed the service port, then you must specify the correct port. When you click "Connect" the application will start and the console will display.
 
-For versions 4.0 and above AMC allows connecting to TLS enabled secure Aerospike clusters. The certificates for the Aerospike secure cluster have to be set up in the [Configuration](/docs/amc/configure/configuration.html#tls-server-certificates) of the AMC at start up. At the time of login you need to enter the name of the certificate identifying the TLS enabled secure Aerospike cluster. This field can be left blank for non TLS Aerospike clusters.
+For versions 4.0 and above AMC allows connecting to TLS enabled secure Aerospike clusters. The certificates for the Aerospike secure cluster have to be set up in the [Configuration](https://github.com/citrusleaf/amc/wiki/Configure-AMC#tls-configuration) of the AMC at start up. At the time of login you need to enter the name of the certificate identifying the TLS enabled secure Aerospike cluster. This field can be left blank for non TLS Aerospike clusters.
 
 Optionally, you can name a cluster to reconnect to it again later. In case security for Aerospike is enabled, users can access amc features depending on their roles.  An Aerospike user with no roles assigned can be used by AMC to conduct basic monitoring of an Aerospike cluster.
 
