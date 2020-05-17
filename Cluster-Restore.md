@@ -1,6 +1,6 @@
 As important as backup a database is the ability to restore the backup. Aerospike allows you to do restores while the cluster is still operating.
 
-You can also use the [command line version of the restore program](/docs/tools/backup/asrestore.html).
+You can also use the [command line version of the restore program](https://www.aerospike.com/docs/tools/backup/index.html#restoring).
 
 **For Aerospike with security enabled the user needs to have sys-admin and read-write roles in order to access this functionality.**
 
