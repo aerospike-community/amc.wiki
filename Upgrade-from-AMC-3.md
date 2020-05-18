@@ -1,11 +1,11 @@
 
-AMC 4.0 represents a major improvement over the previous version. The agent was rewritten in **Go**, which brought about the following performance and stability improvements:
+AMC 4.0 represents a major improvement over the previous version. The agent was rewritten in Go, which brought about the following performance and stability improvements:
    * Faster response to UI requests
    * Handling of large Aerospike clusters 
    * Less memory usage, and 
    * Strictly one and only one connection to a database node
 
-AMC 4.0 also introduces important new features and improvements, such as: 
+### AMC 4.0 new features and improvements 
 * Enabling Basic HTTP authentication between browser and agent
 * Easier configuration and usage of AMC in non-root mode
 * (Enterprise Edition-only, aka EE-only) Configuring clusters to always be monitored
@@ -89,9 +89,9 @@ sudo /etc/init.d/amc start
 sudo /etc/init.d/amc stop
 ```
 
-## MacOS
+## macOS
 
-AMC is now managed via launchctl on MacOS. It will be restarted automatically if it has crashed.
+AMC is now managed via launchctl on macOS. It will be restarted automatically if it has crashed.
 
 #### Install AMC
 ```
