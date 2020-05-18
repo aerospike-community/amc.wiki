@@ -16,6 +16,7 @@ Upgrade
  * [XDR](XDR)
  * [Alert Activity](Alert-Activity)
  * [Alerts](Alerts)
+ * [Refresh Interval](Refresh-Interval)
  * [Admin Console](Admin-Console)
  * [Edit Configuration](Edit-Configuration)
  * [Info Commands](Info-Commands)
