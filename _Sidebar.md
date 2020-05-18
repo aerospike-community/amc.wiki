@@ -24,7 +24,7 @@ Upgrade
    * [Secondary Index](SI-Stats)
  * [Jobs](Jobs)
  * [Namespace Definitions](Namespace-Definitions)
- * [UDF Definitions](UDF Definitions)
+ * [UDF Definitions](UDF-Definitions)
  * [Alerts](Alerts)
    * [Alert Activity](Alert-Activity)
    * [Alert Emails](Alert-Emails)
