@@ -11,7 +11,6 @@ Upgrade
 [User Guide](User-Guide-for-AMC)
  * [Open Console](Open-Console)
  * [Multi Cluster View](Multi-Cluster-View)
- * [Switch Cluster](Switch-Cluster)
  * [Select Nodes](Select-Nodes)
  * [Dashboard](Dashboard)
    * [Node View](Node-View)
