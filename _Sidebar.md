@@ -21,7 +21,7 @@ Upgrade
  * [Refresh Interval](Refresh-Interval)
  * [Admin Console](Admin-Console)
  * [Change Password](Change-Password)
- * [Edit Configuration](Edit-Configuration)
+ * [Server Configuration](Server-Configuration)
  * [Info Commands](Info-Commands)
  * [User Management](User-Management)
  * [Role Management](Role-Management)
