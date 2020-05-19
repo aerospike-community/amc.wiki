@@ -16,7 +16,7 @@ Upgrade
    * [Node View](Node-View)
    * [Namespace View](Namespace-View)
  * [Latency Charts](Latency-Charts)
- * [Statistics](Statistics)
+ * Statistics
    * [Node Stats](Node-Stats)
    * [Namespace Stats](Namespace-Stats)
    * [Secondary Index](SI-Stats)
