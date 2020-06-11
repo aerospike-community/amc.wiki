@@ -38,7 +38,7 @@ sudo tar -xvf aerospike-amc-enterprise-<version>.tar.gz -C /
 ```
 sudo tar -xvf aerospike-amc-enterprise-<version>-darwin.tar.gz -C /Library/ amc/ LaunchAgents/ Logs/
 ```
-To uninstall AMC version 4.0 or later execute the script: sudo /Library/amc/uninstall.sh
+To uninstall AMC version 4.0 or later execute the script: `sudo /Library/amc/uninstall.sh`
 
 ## Restore the backup configuration
 
