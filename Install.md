@@ -4,7 +4,7 @@
 AMC 4.0 and above have no dependencies.
 
 ## Download the binary
-Binaries for easy installation are provided in the Releases section of the repo. They include
+[Binaries](https://github.com/aerospike-community/amc/releases/) for easy installation are provided in the Releases section of the repo. They include
 * An rpm for Redhat and CentOS
 * A deb for Ubuntu and Debian
 * A tarball for generic Linux installations
